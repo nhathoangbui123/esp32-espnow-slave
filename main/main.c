@@ -40,8 +40,7 @@
 //ADC Calibration
 #define ADC_EXAMPLE_CALI_SCHEME     ESP_ADC_CAL_VAL_EFUSE_VREF
 
-#define SSID                "NhatHoang"
-#define PASS                "REDACTED"
+#include "secrets.h"
 #define MY_ESPNOW_WIFI_MODE WIFI_MODE_STA
 #define MY_ESPNOW_WIFI_IF   ESP_IF_WIFI_STA
 
